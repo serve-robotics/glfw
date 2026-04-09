@@ -1,1 +1,6 @@
-@serve-robotics/navigation
+*                               @serve-robotics/navigation
+
+.github/workflows/security*     @serve-robotics/security
+CODEOWNERS                      @serve-robotics/security
+SEC-SCS                         @serve-robotics/security
+
